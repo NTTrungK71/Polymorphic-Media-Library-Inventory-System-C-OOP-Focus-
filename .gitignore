@@ -1,0 +1,7 @@
+build/
+*.o
+*.d
+try
+try_asan
+test_tmp_inventory.txt
+test_bad.txt
